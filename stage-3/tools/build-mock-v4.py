@@ -199,7 +199,14 @@ CHART_GLOSSARY = [
 CHART_GLOSSARY_US_ONLY = [
     (
         "The charts in this briefing.",
-        "Each top gainer in the Dow Jones and Nasdaq Composite sections has one three-part chart: the 52-week range, the 14-day RSI, and the official close versus the 50-day and 200-day averages. The marker labeled “Close” is the official regular-session close on Wednesday 25 November 2026. The averages and the RSI use official closes through that Wednesday.",
+        "This briefing is as of Friday 27 November 2026, after the Hang Seng official close. "
+        "The Hang Seng section is text only: it has no index comparison charts and no per-name chart figures. "
+        "Dow Jones and Nasdaq Composite index comparison charts, per-name charts, and their captions use "
+        "official data from Wednesday 25 November 2026, the latest completed US regular session for this edition. "
+        "Each top gainer in those two sections has one three-part chart: the 52-week range, the 14-day RSI, "
+        "and the official close versus the 50-day and 200-day averages. The marker labeled “Close” is the "
+        "official regular-session close on Wednesday 25 November 2026. The averages and the RSI use official "
+        "closes through that Wednesday.",
     ),
     (
         "52-week range chart.",
